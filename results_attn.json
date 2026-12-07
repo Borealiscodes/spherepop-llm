@@ -1,0 +1,450 @@
+{
+ "source": {
+  "sentences": 8200,
+  "mean_len": 34.575,
+  "entropy_nats_per_sentence": 8.491397286482686,
+  "rate_nats_per_char": 0.2455935585389063
+ },
+ "variants": {
+  "mha": {
+   "cache_bytes_per_token_fp32": 1024,
+   "runs": [
+    {
+     "seed": 0,
+     "val_loss_all_positions": 0.28180814161896706,
+     "all": 0.28180813416838646,
+     "boundary_context": 0.25481399905548446,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 68672,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.07,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.11,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 1,
+     "val_loss_all_positions": 0.28166763857007027,
+     "all": 0.28166763111948967,
+     "boundary_context": 0.2549031602049784,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 68672,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.0,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.08,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 2,
+     "val_loss_all_positions": 0.28276171162724495,
+     "all": 0.28276170417666435,
+     "boundary_context": 0.2550451166187193,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 68672,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.01,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.04,
+      "sing/none/no-clause": 0.99,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 3,
+     "val_loss_all_positions": 0.281643595546484,
+     "all": 0.2816436067223549,
+     "boundary_context": 0.2546455640963212,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 68672,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.02,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.08,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 4,
+     "val_loss_all_positions": 0.28182848170399666,
+     "all": 0.28182848915457726,
+     "boundary_context": 0.2546455004268402,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 68672,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.01,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.05,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    }
+   ]
+  },
+  "mqa": {
+   "cache_bytes_per_token_fp32": 256,
+   "runs": [
+    {
+     "seed": 0,
+     "val_loss_all_positions": 0.2824036069214344,
+     "all": 0.282403614372015,
+     "boundary_context": 0.2547955004183509,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 56384,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.0,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.04,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.61,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 1,
+     "val_loss_all_positions": 0.2826336808502674,
+     "all": 0.2826336808502674,
+     "boundary_context": 0.25476471622427416,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 56384,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.18,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.01,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.35,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.63,
+      "sing/none/no-clause": 0.94,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 2,
+     "val_loss_all_positions": 0.2820424400269985,
+     "all": 0.2820424437522888,
+     "boundary_context": 0.2547605432203718,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 56384,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.82,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.67,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.58,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.8,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 3,
+     "val_loss_all_positions": 0.2832929939031601,
+     "all": 0.2832929976284504,
+     "boundary_context": 0.25520661691024066,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 56384,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.07,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.16,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.72,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.99,
+      "sing/none/no-clause": 0.92,
+      "plur/none/no-clause": 0.98
+     }
+    },
+    {
+     "seed": 4,
+     "val_loss_all_positions": 0.2823265306651592,
+     "all": 0.2823265269398689,
+     "boundary_context": 0.2547225298873033,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 56384,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.01,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.11,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.05,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.53,
+      "sing/none/no-clause": 0.95,
+      "plur/none/no-clause": 0.99
+     }
+    }
+   ]
+  },
+  "gqa": {
+   "cache_bytes_per_token_fp32": 512,
+   "runs": [
+    {
+     "seed": 0,
+     "val_loss_all_positions": 0.28222259879112244,
+     "all": 0.28222260251641273,
+     "boundary_context": 0.2545559439959849,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 60480,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.7,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.13,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.66,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.9,
+      "sing/none/no-clause": 0.97,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 1,
+     "val_loss_all_positions": 0.2827245257794857,
+     "all": 0.2827245332300663,
+     "boundary_context": 0.25490783195314876,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 60480,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.18,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.32,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.82,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.42,
+      "sing/none/no-clause": 0.98,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 2,
+     "val_loss_all_positions": 0.2815491110086441,
+     "all": 0.2815491184592247,
+     "boundary_context": 0.2544862869308458,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 60480,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.0,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.0,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 3,
+     "val_loss_all_positions": 0.28232356160879135,
+     "all": 0.28232355415821075,
+     "boundary_context": 0.255184581964015,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 60480,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.28,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.35,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.46,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.71,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 4,
+     "val_loss_all_positions": 0.28198644891381264,
+     "all": 0.28198644146323204,
+     "boundary_context": 0.2546242029854365,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 60480,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.13,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.01,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.02,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.38,
+      "sing/none/no-clause": 0.96,
+      "plur/none/no-clause": 1.0
+     }
+    }
+   ]
+  },
+  "mla": {
+   "cache_bytes_per_token_fp32": 192,
+   "runs": [
+    {
+     "seed": 0,
+     "val_loss_all_positions": 0.2876865640282631,
+     "all": 0.2876865565776825,
+     "boundary_context": 0.25842752596356544,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 63552,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.06,
+      "sing/opposite/grammatical": 0.99,
+      "sing/opposite/conflict": 0.01,
+      "plur/same/grammatical": 0.99,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.0,
+      "sing/none/no-clause": 0.94,
+      "plur/none/no-clause": 0.9
+     }
+    },
+    {
+     "seed": 1,
+     "val_loss_all_positions": 0.2858913838863373,
+     "all": 0.2858913950622082,
+     "boundary_context": 0.25817776385396973,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 63552,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.14,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.07,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.03,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.06,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 2,
+     "val_loss_all_positions": 0.28531570360064507,
+     "all": 0.28531570360064507,
+     "boundary_context": 0.25705081934557283,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 63552,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.08,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.04,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.16,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.19,
+      "sing/none/no-clause": 0.83,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 3,
+     "val_loss_all_positions": 0.28402694314718246,
+     "all": 0.28402695059776306,
+     "boundary_context": 0.25647473788123587,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 63552,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.05,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.03,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.12,
+      "sing/none/no-clause": 0.88,
+      "plur/none/no-clause": 1.0
+     }
+    },
+    {
+     "seed": 4,
+     "val_loss_all_positions": 0.2839134633541107,
+     "all": 0.2839134596288204,
+     "boundary_context": 0.25609746702430236,
+     "oracle_boundary_context": 0.25183307884641765,
+     "fraction": 0.702117919921875,
+     "params": 63552,
+     "probe": {
+      "sing/same/grammatical": 1.0,
+      "sing/same/conflict": 0.0,
+      "sing/opposite/grammatical": 1.0,
+      "sing/opposite/conflict": 0.0,
+      "plur/same/grammatical": 1.0,
+      "plur/same/conflict": 0.0,
+      "plur/opposite/grammatical": 1.0,
+      "plur/opposite/conflict": 0.0,
+      "sing/none/no-clause": 1.0,
+      "plur/none/no-clause": 1.0
+     }
+    }
+   ]
+  }
+ }
+}

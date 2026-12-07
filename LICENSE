@@ -1,0 +1,22 @@
+Licensing of Language Model Construction in SpherePOP
+
+Author: Flyxion
+
+To the extent possible under law, the author has waived all copyright and
+related or neighboring rights in the original textbook text and companion
+code in this repository under the CC0 1.0 Universal Public Domain Dedication.
+This includes the original LaTeX source, compiled textbook, Python source,
+and code listings embedded in the textbook.
+
+The full CC0 dedication is provided in LICENSE-CC0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+As an additional option, the original companion code and embedded code
+listings are also offered under the MIT License in LICENSE-MIT. Recipients
+may choose either CC0 or MIT for that code. The MIT alternative does not
+impose attribution or notice requirements on recipients choosing CC0.
+
+Attribution to the author is appreciated but not required under CC0.
+
+Third-party material and dependencies retain their respective terms. This
+notice applies only to rights the author is entitled to waive or license.

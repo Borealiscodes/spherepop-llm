@@ -1,0 +1,192 @@
+{
+ "source": {
+  "sentences": 8200,
+  "mean_len": 34.575,
+  "entropy_nats_per_sentence": 8.491397286482686,
+  "rate_nats_per_char": 0.2455935585389063
+ },
+ "moe": {
+  "dense": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.28366586565971375,
+    "boundary_context": 0.25580538328008867,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.2836150601506233,
+    "boundary_context": 0.25594384317816316,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.2842683121562004,
+    "boundary_context": 0.2560093405038752,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   }
+  ],
+  "moe_unbalanced": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.28143222257494926,
+    "boundary_context": 0.25431419893520857,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.40576171875
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.2821819931268692,
+    "boundary_context": 0.25477955386624856,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.3427734375
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.28128572180867195,
+    "boundary_context": 0.25451234897174635,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.7861328125
+   }
+  ],
+  "moe_bias_balanced": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.2813403233885765,
+    "boundary_context": 0.25442809567808167,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.05810546875
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.28194228932261467,
+    "boundary_context": 0.25479507330224904,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.048828125
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.2822061665356159,
+    "boundary_context": 0.2551001031742717,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 184384,
+    "imbalance": 1.1181640625
+   }
+  ]
+ },
+ "mtp_checks": {
+  "target_is_token_two_ahead": true,
+  "perturbation_from_position_40_changes_logits_before_40": 0.0,
+  "perturbation_changes_logits_after_40": 3.308241128921509
+ },
+ "mtp": {
+  "next_token_only": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.2995225116610527,
+    "boundary_context": 0.26593698841571994,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.2983311414718628,
+    "boundary_context": 0.2670256012436432,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.298165000975132,
+    "boundary_context": 0.2648406132169014,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 68672
+   }
+  ],
+  "with_mtp": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.3004068061709404,
+    "boundary_context": 0.26572480721730074,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 109760
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.2972610630095005,
+    "boundary_context": 0.26617137169275246,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 109760
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.29714253544807434,
+    "boundary_context": 0.2644211639816822,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 109760
+   }
+  ]
+ },
+ "distill": {
+  "teacher": {
+   "val_loss_all_positions": 0.27965807542204857,
+   "boundary_context": 0.2536880785645741,
+   "oracle_boundary_context": 0.25183307884641765,
+   "params": 268416
+  },
+  "student_ce_only": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.6515675634145737,
+    "boundary_context": 0.5872290035879026,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.5859258398413658,
+    "boundary_context": 0.5220622073750651,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.6114525496959686,
+    "boundary_context": 0.540445056251562,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   }
+  ],
+  "student_distilled": [
+   {
+    "seed": 0,
+    "val_loss_all_positions": 0.6333349868655205,
+    "boundary_context": 0.5688165643200982,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   },
+   {
+    "seed": 1,
+    "val_loss_all_positions": 0.5654127895832062,
+    "boundary_context": 0.5009407537227121,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   },
+   {
+    "seed": 2,
+    "val_loss_all_positions": 0.5966811329126358,
+    "boundary_context": 0.5262969388392663,
+    "oracle_boundary_context": 0.25183307884641765,
+    "params": 17952
+   }
+  ]
+ }
+}

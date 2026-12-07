@@ -1,0 +1,51 @@
+name: Deploy Audio Overview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - How_SpherePOP_Builds_Verifiable_AI.mp3
+      - How_SpherePOP_Builds_Verifiable_AI.vtt
+      - language-model-construction.pdf
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7.0.1
+      - name: Configure Pages
+        uses: actions/configure-pages@v6.0.0
+      - name: Stage the four published files
+        shell: bash
+        run: |
+          publish_dir="$RUNNER_TEMP/spherepop-pages"
+          mkdir -p "$publish_dir"
+          cp -- \
+            index.html \
+            How_SpherePOP_Builds_Verifiable_AI.mp3 \
+            How_SpherePOP_Builds_Verifiable_AI.vtt \
+            language-model-construction.pdf \
+            "$publish_dir/"
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: ${{ runner.temp }}/spherepop-pages
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
