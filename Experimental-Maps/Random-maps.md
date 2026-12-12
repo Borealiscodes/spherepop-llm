@@ -1,3 +1,5 @@
+# ⚠️ Not Authoritative just playing around 
+
 # Architectural Restriction Map: Bounding Constructive Verification (`SpherePOP`) and Spectral Stabilization in Neural Execution Pipelines
 
 **Date:** December 2026  
