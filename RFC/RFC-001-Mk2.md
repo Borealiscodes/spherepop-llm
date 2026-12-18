@@ -4,7 +4,7 @@
 - **Status:** Draft — Progressive Blinded Examination
 - **Date:** 2026-12-18
 - **Primary Specimen:** `Borealiscodes/sutra-abacus` (`v0.3.0`, `#![no_std]`, `#![forbid(unsafe_code)]`, `FP_OPS = 0`)
-- **License:** `GPL-3.0-or-later` (matching `sutra-abacus`)
+- **License:** `MIT` 
 
 ---
 
