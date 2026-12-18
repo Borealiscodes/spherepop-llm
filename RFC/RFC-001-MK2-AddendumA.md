@@ -4,7 +4,7 @@
 - **Status:** Draft — Standalone Architectural & Methodological Boundary
 - **Date:** 2026-12-18
 - **Audited File:** `Borealiscodes/NDH-Canvas-Adapter-Enhanced/Demo/core.py` (83 lines, `main` branch)
-- **License:** `GPL-3.0-or-later`
+- **License:** `MIT`
 
 ---
 
