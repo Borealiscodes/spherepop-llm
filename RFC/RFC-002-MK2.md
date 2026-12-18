@@ -6,7 +6,7 @@
 - **Audited References:**
   - `Borealiscodes/admissible-billiards` (*Playable Modes Guide* pasted inline; unblinded for this revision)
   - `standardgalactic/example` (*Autohotkey Examples* — `AutoCorrect.ahk`, `HotkeyParser.ahk`, `Hotstring Helper.ahk`, `Swap Key Value.ahk`, `Vim Navigation Basics.txt`, `Class_SQLiteDB.ahk`, `Clipjump.ahk`)
-- **License:** `GPL-3.0-or-later`
+- **License:** MIT`
 
 ---
 
