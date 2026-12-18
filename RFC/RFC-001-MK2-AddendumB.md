@@ -3,7 +3,7 @@
 - **Identifier:** `RFC-001-ADDENDUM-B`
 - **Status:** Draft — Literature Audit Companion to `RFC-001-ADDENDUM-A`
 - **Date:** 2026-12-18
-- **License:** `GPL-3.0-or-later`
+- **License:** `MIT`
 
 ---
 
